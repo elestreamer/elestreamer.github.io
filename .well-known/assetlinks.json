@@ -1,0 +1,15 @@
+[
+  {
+    "relation": [
+      "delegate_permission/common.handle_all_urls"
+    ],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "com.egyptstore.app",
+      "sha256_cert_fingerprints": [
+        "4B:A6:3E:E3:66:69:E5:84:55:E6:68:23:B6:44:7E:58:81:FE:13:E7:DA:EB:03:4E:45:C8:2C:36:33:EB:03:6C",
+        "4ba63ee36669e58455e66823b6447e5881fe13e7daeb034e45c82c3633eb036c"
+      ]
+    }
+  }
+]
